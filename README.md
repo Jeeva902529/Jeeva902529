@@ -1,5 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11110f,55:31572c,100:c6ff26&height=190&section=header&text=Jeevanantham%20R&fontSize=46&fontColor=f3f0e8&fontAlignY=38&desc=Data%20Analytics%20%7C%20Python%20and%20SQL%20ETL%20%7C%20NetSuite%20ERP&descAlignY=62&descSize=15" width="100%" alt="Jeevanantham R"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11110f,55:31572c,100:c6ff26&height=185&section=header&text=Jeevanantham%20R&fontSize=46&fontColor=f3f0e8&fontAlignY=38&desc=Data%20Analytics%20%7C%20Python%20and%20SQL%20ETL%20%7C%20NetSuite%20ERP&descAlignY=62&descSize=15" width="100%" alt="Jeevanantham R"/>
+</div>
+
+<div align="center">
+  <a href="https://github.com/Jeeva902529">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=900&color=2EA043&center=true&vCenter=true&width=640&lines=Data+%26+ERP+Analyst+%7C+Python+%26+SQL+ETL;Walmart+%26+Amazon+Marketplace+Reconciliation;NetSuite+ERP+Automation+%26+Power+BI;Full-Stack+Web+(PHP+%C2%B7+MySQL+%C2%B7+MERN)" alt="Dynamic Role Summary"/>
+  </a>
 </div>
 
 <div align="center">
@@ -17,13 +23,35 @@
   </a>
 </div>
 
-<br/>
+<p align="center">
+  <a href="#about-me">About</a> •
+  <a href="#interactive-architecture">Architecture</a> •
+  <a href="#core-capabilities">Capabilities</a> •
+  <a href="#featured-projects">Projects</a> •
+  <a href="#tech-stack">Tech Stack</a> •
+  <a href="#connect-with-me">Connect</a>
+</p>
+
+---
 
 ## About Me
 
-I'm a **Data & ERP Analyst** with a **B.E. in Computer Science & Engineering** and full-stack software development background. I build automated **ETL pipelines**, **reconciliation systems**, and **BI reporting tools** across **Amazon, Walmart, Shopee, and Target Plus**—bridging raw marketplace settlements with **NetSuite ERP** and **Power BI**.
+I'm a **Data & ERP Analyst** with a **B.E. in Computer Science & Engineering** and full-stack software development experience. I build automated **ETL pipelines**, **financial reconciliation systems**, and **BI dashboards** across **Amazon, Walmart, Shopee, and Target Plus**—turning raw marketplace settlement feeds into verified **NetSuite ERP** entries and actionable business insights.
 
-> **End-to-End Pipeline:** `Marketplace Feeds (Amazon · Walmart · Shopee · Target+)` → `Python / PHP ETL & SQL Validation` → `NetSuite ERP Imports` → `Power BI & Reconciliation Dashboards`
+---
+
+## Interactive Architecture
+
+*Click and drag or zoom the diagram below to explore how raw marketplace feeds flow into NetSuite ERP and BI reporting:*
+
+```mermaid
+flowchart LR
+    A["Marketplace Feeds<br/>(Amazon · Walmart · Shopee · Target+)"] --> B["ETL & Ingestion<br/>(Python · Pandas · PhpSpreadsheet)"]
+    B --> C["SQL Staging & Validation<br/>(MySQL · Stored Procedures)"]
+    C --> D["Variance & Audit Layer<br/>(Missing Orders · Fee Mapping)"]
+    D --> E["NetSuite ERP Exports<br/>(Invoices · Credit Memos · Fees)"]
+    D --> F["BI & Monitoring<br/>(Power BI · DAX · PHP Dashboards)"]
+```
 
 ---
 
@@ -35,16 +63,16 @@ I'm a **Data & ERP Analyst** with a **B.E. in Computer Science & Engineering** a
 
 ### Data Analytics, ETL & BI
 - **Marketplace Analytics:** Sales, fee, refund, and profitability analysis across Amazon, Walmart, Shopee & Target Plus
-- **ETL Automation:** Python (`Pandas`), SQL, and PHP (`PhpSpreadsheet`) pipelines for Excel/CSV ingestion and validation
-- **Business Intelligence:** Power BI dashboards, DAX modeling, and KPI/reconciliation reporting
+- **ETL Pipelines:** Python (`Pandas`), SQL, and PHP (`PhpSpreadsheet`) workflows for automated Excel/CSV parsing
+- **Business Intelligence:** Interactive Power BI dashboards, DAX modeling, and KPI/reconciliation reporting
 
 </td>
 <td width="50%" valign="top">
 
-### ERP Integration & Web Engineering
+### ERP Integration & Full-Stack
 - **NetSuite Reconciliation:** Order-level variance detection, fee mapping, and stored-procedure CSV batch generation
-- **Operations Monitoring:** Order acknowledgement tracking, missing/duplicate record alerts, and automated workflows
-- **Full-Stack Web:** React, Node.js, Express, MongoDB, PHP, and MySQL application development
+- **Operations Monitoring:** Order acknowledgement tracking, missing/duplicate order alerts, and automated reports
+- **Web Engineering:** React, Vite, Node.js, Express, MongoDB, PHP, and MySQL application development
 
 </td>
 </tr>
@@ -54,20 +82,51 @@ I'm a **Data & ERP Analyst** with a **B.E. in Computer Science & Engineering** a
 
 ## Featured Projects
 
-### 1. [Walmart vs. NetSuite Reconciliation Suite](https://github.com/Jeeva902529/walmart-netsuite-reconciliation)
-*End-to-end financial reconciliation & ERP CSV import pipeline built with **PHP 8, MySQL Stored Procedures, and PhpSpreadsheet**.*
+### 1. [Walmart vs. NetSuite Reconciliation Suite](https://github.com/Jeeva902529/walmart-netsuite-reconciliation) *(Flagship)*
+*Automated settlement reconciliation & ERP CSV import pipeline built with **PHP 8, MySQL Stored Procedures, and PhpSpreadsheet**.*
 
-- **Automated Spreadsheet Ingestion:** Dynamically parses Walmart Marketplace and NetSuite `.xls`/`.xlsx` exports into normalized MySQL staging tables inside PDO transactions.
-- **3-Way Discrepancy Dashboard (`difference.php`):** Reconciles **Sales**, **Refunds**, and **Other** adjustments to surface missing ERP/marketplace orders and dollar variances (`> $0.01`).
-- **Category Mapping Audit (`report.php`):** Aggregates Walmart fee categories against mapped NetSuite Invoice and Credit Memo line items with zero-variance verification.
-- **Stored-Procedure Export Engine (`Sett.php`):** Orchestrates a **28-table / 9-stored-procedure** MySQL schema (`schema.sql`) to generate NetSuite-ready CSV import batches across WFS and Seller-Fulfilled channels.
+> **Explore Code:** [Repository](https://github.com/Jeeva902529/walmart-netsuite-reconciliation) · [DB Schema (28 Tables / 9 Stored Procs)](https://github.com/Jeeva902529/walmart-netsuite-reconciliation/blob/main/database/schema.sql) · [Variance Dashboard](https://github.com/Jeeva902529/walmart-netsuite-reconciliation/blob/main/difference.php) · [Export Runner](https://github.com/Jeeva902529/walmart-netsuite-reconciliation/blob/main/Sett.php)
 
-<details>
-<summary>Preview Dashboard Screenshot</summary>
+<details open>
+<summary><b>Interactive UI Preview 1: Reconciliation Variance Dashboard (<code>difference.php</code>)</b></summary>
 <br/>
+<p>Cross-checks <b>Sales</b>, <b>Refunds</b>, and <b>Other</b> adjustments between Walmart and NetSuite, surfacing missing ERP/marketplace orders and order-level discrepancies (&gt; $0.01).</p>
 <div align="center">
   <a href="https://github.com/Jeeva902529/walmart-netsuite-reconciliation">
-    <img src="https://raw.githubusercontent.com/Jeeva902529/walmart-netsuite-reconciliation/main/docs/screenshots/reconciliation-dashboard.png" width="85%" alt="Walmart vs NetSuite Reconciliation Dashboard"/>
+    <img src="https://raw.githubusercontent.com/Jeeva902529/walmart-netsuite-reconciliation/main/docs/screenshots/reconciliation-dashboard.png" width="90%" alt="Reconciliation Variance Dashboard"/>
+  </a>
+</div>
+</details>
+
+<details>
+<summary><b>Interactive UI Preview 2: Mapped Category Financial Summary (<code>report.php</code>)</b></summary>
+<br/>
+<p>Aggregates Walmart <code>Amount_Type</code> totals against mapped NetSuite Invoice and Credit Memo categories to verify zero net variance.</p>
+<div align="center">
+  <a href="https://github.com/Jeeva902529/walmart-netsuite-reconciliation">
+    <img src="https://raw.githubusercontent.com/Jeeva902529/walmart-netsuite-reconciliation/main/docs/screenshots/category-summary-report.png" width="75%" alt="Category Mapping Summary Report"/>
+  </a>
+</div>
+</details>
+
+<details>
+<summary><b>Interactive UI Preview 3: Dynamic Excel Ingestion (<code>upload_walmart_report.php</code>)</b></summary>
+<br/>
+<p>Parses <code>.xls</code>/<code>.xlsx</code> workbooks via <code>PhpSpreadsheet</code>, normalizes dynamic column headers, and batch-loads staging tables inside PDO transactions.</p>
+<div align="center">
+  <a href="https://github.com/Jeeva902529/walmart-netsuite-reconciliation">
+    <img src="https://raw.githubusercontent.com/Jeeva902529/walmart-netsuite-reconciliation/main/docs/screenshots/excel-upload-ui.png" width="60%" alt="Excel Report Upload UI"/>
+  </a>
+</div>
+</details>
+
+<details>
+<summary><b>Interactive UI Preview 4: Stored-Procedure CSV Export Runner (<code>Sett.php</code>)</b></summary>
+<br/>
+<p>Runs MySQL stored procedures (<code>idcheck</code>, <code>invoice</code>, <code>Invoice_fee</code>, <code>other</code>, <code>Refund</code>) and exports NetSuite-ready CSV batches for WFS and Seller-Fulfilled channels.</p>
+<div align="center">
+  <a href="https://github.com/Jeeva902529/walmart-netsuite-reconciliation">
+    <img src="https://raw.githubusercontent.com/Jeeva902529/walmart-netsuite-reconciliation/main/docs/screenshots/settlement-export-runner.png" width="85%" alt="Settlement Export Runner"/>
   </a>
 </div>
 </details>
@@ -75,30 +134,62 @@ I'm a **Data & ERP Analyst** with a **B.E. in Computer Science & Engineering** a
 ---
 
 ### 2. [Online Restaurant Management System](https://github.com/Jeeva902529/Online-restaurant-management-system) *(MERN Stack)*
-*Full-stack ordering and restaurant operations platform with separate customer, admin, and API services deployed on Vercel.*
+*Full-stack restaurant ordering & operations platform with live customer and admin deployments on Vercel.*
 
-- **Live Deployments:** [Customer App (`User-Host`)](https://user-host-pb74.vercel.app) · [Admin Dashboard (`Admin-Host`)](https://admin-host.vercel.app)
-- **Repositories:** [Full-Stack Monorepo](https://github.com/Jeeva902529/Online-restaurant-management-system) · [Backend API (`Back-end-res`)](https://github.com/Jeeva902529/Back-end-res)
-- **Tech Stack:** React, Vite, Node.js, Express.js, MongoDB
+- **Live Demos:** [Open Customer App (`User-Host`)](https://user-host-pb74.vercel.app) · [Open Admin Dashboard (`Admin-Host`)](https://admin-host.vercel.app)
+- **Source Code:** [Full-Stack Monorepo](https://github.com/Jeeva902529/Online-restaurant-management-system) · [User Repo](https://github.com/Jeeva902529/User-Host) · [Admin Repo](https://github.com/Jeeva902529/Admin-Host) · [Backend API](https://github.com/Jeeva902529/Back-end-res)
+
+<details>
+<summary><b>Click to expand Architecture & Stack Breakdown</b></summary>
+<br/>
+
+- **Frontend (`React` + `Vite`):** Separate customer-facing ordering interface (`User-Host`) and management dashboard (`Admin-Host`).
+- **Backend (`Node.js` + `Express`):** Modular REST API structure with controllers, routes, auth/request middleware, and database config (`Back-end-res`).
+- **Database (`MongoDB`):** Schema models for menu items, orders, and user/admin workflows.
+
+</details>
 
 ---
 
-### 3. Marketplace Operations & BI Workflows *(Industry Experience)*
-*Production analytics and automation workflows built across multi-channel e-commerce operations.*
+### 3. Marketplace Operations & BI Workflows *(Click Each Card to Explore)*
 
-- **Amazon Data Analytics:** Built Python & MySQL pipelines to clean and model transaction feeds into Power BI (DAX) profitability and product-performance dashboards.
-- **Target Plus Monitoring Dashboard:** Built PHP/MySQL/JS validation tools to monitor order acknowledgements, tracking updates, and missing/duplicate order records.
-- **Multi-Channel NetSuite Sync:** Supported daily reconciliation and ERP CSV import preparation across Amazon, Walmart, Shopee, and Target Plus.
+<details>
+<summary><b>Amazon E-commerce Data Analytics Pipeline (Python · MySQL · Power BI)</b></summary>
+<br/>
+
+- Built automated data import pipelines in **Python (`Pandas`)** and **MySQL** to clean, normalize, and validate marketplace transaction data.
+- Modeled sales, revenue, marketplace fees, and product profitability metrics in **Power BI (DAX)** for executive reporting.
+
+</details>
+
+<details>
+<summary><b>Multi-Channel Marketplace & NetSuite Automation (PHP · Python · SQL)</b></summary>
+<br/>
+
+- Automated daily settlement processing and reconciliation across **Amazon, Walmart, Shopee, and Target Plus**.
+- Built **PHP** and **Python** scripts to prepare structured CSV import templates and verify financial consistency inside **NetSuite ERP**.
+
+</details>
+
+<details>
+<summary><b>Target Plus Order Monitoring Dashboard (PHP · MySQL · JavaScript)</b></summary>
+<br/>
+
+- Built operational monitoring dashboards tracking order acknowledgements and shipment tracking syncs.
+- Automated detection of missing, invalid, and duplicate order records before ERP posting.
+
+</details>
 
 ---
 
 ### More Public Repositories
 
-| Repository | Stack | Link |
+| Project | Stack | Links |
 | :--- | :--- | :--- |
-| **Developer Portfolio** | HTML, CSS, JavaScript | [Live Site](https://portfolio-omega-lilac-49.vercel.app) · [Repo](https://github.com/Jeeva902529/portfolio) |
-| **Online Course Platform UI** | HTML, CSS, JavaScript | [Repo](https://github.com/Jeeva902529/Course-selling-website) |
-| **Voting Web Application** | Django, Python, HTML | [Repo](https://github.com/Jeeva902529/NM_JEEVANANTHAM.R_VOTING-WEB-APPLICATION-USING-DJANGO-FRAMEWORK) |
+| **Developer Portfolio** | HTML, CSS, JavaScript | [Live Site](https://portfolio-omega-lilac-49.vercel.app) · [Repository](https://github.com/Jeeva902529/portfolio) |
+| **Online Course Platform** | HTML, CSS, JavaScript | [Repository](https://github.com/Jeeva902529/Course-selling-website) |
+| **Voting Web Application** | Python, Django, HTML | [Repository](https://github.com/Jeeva902529/NM_JEEVANANTHAM.R_VOTING-WEB-APPLICATION-USING-DJANGO-FRAMEWORK) |
+| **Resume PDF** | Technical CV | [View Resume](https://github.com/Jeeva902529/Resume-/blob/main/resume.pdf) |
 
 ---
 
@@ -120,15 +211,21 @@ I'm a **Data & ERP Analyst** with a **B.E. in Computer Science & Engineering** a
 
 ---
 
-## GitHub Activity
+## Connect With Me
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jeeva902529&show_icons=true&theme=merko&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeeva902529&layout=compact&theme=merko&hide_border=true" alt="Top Languages"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Jeeva902529&theme=merko&hide_border=true" alt="GitHub Streak"/>
+  <a href="https://www.linkedin.com/in/jeevanantham-r-915514283">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://portfolio-omega-lilac-49.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-c6ff26?style=for-the-badge&logo=vercel&logoColor=11110f" alt="Portfolio"/>
+  </a>
+  <a href="mailto:jeevanantham902529@gmail.com">
+    <img src="https://img.shields.io/badge/Email-11110f?style=for-the-badge&logo=gmail&logoColor=c6ff26" alt="Email"/>
+  </a>
+  <a href="https://github.com/Jeeva902529">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
 </div>
 
 <br/>
