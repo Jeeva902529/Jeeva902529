@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11110f,55:31572c,100:c6ff26&height=190&section=header&text=Jeevanantham%20R&fontSize=46&fontColor=f3f0e8&fontAlignY=38&desc=Data%20%26%20ERP%20Analyst%20%7C%20Python%20%26%20SQL%20ETL%20%7C%20Full-Stack%20Developer&descAlignY=62&descSize=15" width="100%" alt="Jeevanantham R"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11110f,55:31572c,100:c6ff26&height=190&section=header&text=Jeevanantham%20R&fontSize=46&fontColor=f3f0e8&fontAlignY=38&desc=Data%20Analytics%20%7C%20Python%20and%20SQL%20ETL%20%7C%20NetSuite%20ERP&descAlignY=62&descSize=15" width="100%" alt="Jeevanantham R"/>
 </div>
 
 <div align="center">
@@ -23,9 +23,7 @@
 
 I'm a **Data & ERP Analyst** with a **B.E. in Computer Science & Engineering** and full-stack software development background. I build automated **ETL pipelines**, **reconciliation systems**, and **BI reporting tools** across **Amazon, Walmart, Shopee, and Target Plus**—bridging raw marketplace settlements with **NetSuite ERP** and **Power BI**.
 
-```text
-Marketplace Data (Amazon · Walmart · Shopee · Target+) ──▶ Python / PHP ETL & SQL Validation ──▶ NetSuite ERP Imports ──▶ Power BI & Reconciliation Dashboards
-```
+> **End-to-End Pipeline:** `Marketplace Feeds (Amazon · Walmart · Shopee · Target+)` → `Python / PHP ETL & SQL Validation` → `NetSuite ERP Imports` → `Power BI & Reconciliation Dashboards`
 
 ---
 
