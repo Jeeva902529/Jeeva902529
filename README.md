@@ -1,142 +1,189 @@
+
+# Jeevanantham R | Data & ERP Analyst
+
 <div align="center">
-
-# Jeevanantham R
-
-**Data & ERP Analyst** · Python ETL · SQL · Business Intelligence · NetSuite
-
-<img src="https://img.shields.io/badge/Focus-Data%20Analytics-31572c?style=flat-square&labelColor=11110f"/>
-<img src="https://img.shields.io/badge/ETL-Python%20%26%20SQL-3776AB?style=flat-square&labelColor=11110f"/>
-<img src="https://img.shields.io/badge/BI-Power%20BI-F2C811?style=flat-square&labelColor=11110f"/>
-<img src="https://img.shields.io/badge/ERP-NetSuite-31572c?style=flat-square&labelColor=11110f"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11110f,55:31572c,100:c6ff26&height=200&section=header&text=Jeevanantham%20R&fontSize=48&fontColor=f3f0e8&fontAlignY=38&desc=Data%20Analytics%20%7C%20Python%20ETL%20%7C%20Business%20Intelligence&descAlignY=60&descSize=15" width="100%" alt="Jeevanantham R"/>
 </div>
 
----
+<div align="center">
+  <img src="https://img.shields.io/badge/FOCUS-Data%20Analytics-c6ff26?style=for-the-badge&labelColor=11110f"/>
+  <img src="https://img.shields.io/badge/ETL-Python%20%26%20SQL-3776AB?style=for-the-badge&labelColor=11110f"/>
+  <img src="https://img.shields.io/badge/BI-Power%20BI-F2C811?style=for-the-badge&labelColor=11110f"/>
+  <img src="https://img.shields.io/badge/ERP-NetSuite-31572c?style=for-the-badge&labelColor=11110f"/>
+</div>
 
-## About
+<br/>
 
-I am a Data & ERP Analyst at **Purplepatch Technology**, with a software development background and hands-on experience in e-commerce data analytics, ETL automation, business intelligence, and ERP integration.
+## About Me
 
-I work with marketplace data from Amazon, Walmart, Shopee, and Target Plus, building automated data pipelines, monitoring dashboards, and reporting solutions. My goal is to turn raw operational data into reliable information that supports business decisions.
+I'm a Data & ERP Analyst with a Software Development background and hands-on experience in e-commerce data analytics, ETL automation, business intelligence, and ERP integration.
+
+I work with marketplace data across Amazon, Walmart, Shopee, and Target Plus, developing automated data pipelines, monitoring dashboards, and reporting solutions.
+
+My focus is on transforming raw operational data into reliable information that supports business decisions.
 
 ```text
 Raw Data → Extraction → Transformation → Validation → ERP Integration → Business Intelligence
 ```
 
----
+## What I Do
 
-## Core Competencies
+<table>
+<tr>
+<td width="50%" valign="top">
 
-| Area | Capabilities |
-|---|---|
-| **Data Analytics** | Marketplace sales analysis, profitability analysis, inventory monitoring, data validation, monthly reconciliation, KPI reporting |
-| **ETL & Automation** | Python-based ETL pipelines, SQL data processing, CSV/Excel automation, data cleaning and transformation, Selenium automation, API integration |
-| **Business Intelligence** | Power BI dashboards, DAX and data modelling, interactive reporting, PHP-based dashboards, KPI monitoring |
-| **ERP & E-commerce** | NetSuite integration, NetSuite CSV imports, order and refund processing, marketplace reconciliation, sales and fee analysis, transaction monitoring |
+### Data Analytics
 
----
+- Marketplace Sales Analysis
+- Profitability Analysis
+- Inventory Monitoring
+- Data Validation
+- SQL Query Optimization
+- Monthly Reconciliation
+- KPI Reporting
+
+</td>
+<td width="50%" valign="top">
+
+### ETL & Automation
+
+- Python-based ETL Pipelines
+- SQL Data Processing
+- CSV / Excel Automation
+- Data Transformation
+- Data Cleaning & Validation
+- Selenium Automation
+- API Integration
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Business Intelligence
+
+- Power BI Dashboards
+- DAX & Data Modelling
+- Interactive Reports
+- PHP-based Dashboards
+- KPI Monitoring
+- Business Reporting
+
+</td>
+<td width="50%" valign="top">
+
+### ERP & E-commerce
+
+- NetSuite ERP Integration
+- NetSuite CSV Imports
+- Order & Refund Processing
+- Marketplace Reconciliation
+- Sales & Fee Analysis
+- Transaction Monitoring
+
+</td>
+</tr>
+</table>
 
 ## Technical Skills
 
-**Languages & Databases**
+### Programming & Data
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=python,php,mysql,postgres,js" />
+</div>
 
-**Analytics & BI**
+### Data Analytics & BI
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square)
+<div align="left">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+</div>
 
-**Web Development (MERN)**
+### MERN Stack Development
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" />
+</div>
 
-**Tools & Integration**
+### Tools & Technologies
 
-![NetSuite](https://img.shields.io/badge/NetSuite-31572C?style=flat-square)
-![REST API](https://img.shields.io/badge/REST%20API-FF6C37?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,selenium" />
+</div>
 
----
+<div align="left">
+  <img src="https://img.shields.io/badge/NetSuite-ERP-31572c?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Power%20Query-Data%20Transformation-217346?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/REST%20API-Integration-FF6C37?style=for-the-badge"/>
+</div>
 
 ## Featured Projects
 
-### Amazon E-commerce Data Analytics
-Built an end-to-end analytics workflow for Amazon marketplace transaction data, from ingestion through to business reporting.
+### 1. Amazon E-commerce Data Analytics
 
-- Developed a data import pipeline using Python and MySQL
-- Cleaned, transformed, and validated marketplace transaction data
-- Analyzed sales, revenue, profitability, and product performance
-- Delivered Power BI dashboards for business insights
+- Built a data import pipeline using Python and MySQL.
+- Processed marketplace transaction data.
+- Performed data cleaning, transformation, and validation.
+- Analyzed sales, revenue, profitability, and product performance.
+- Developed Power BI dashboards for business insights.
 
-`Python` `MySQL` `Pandas` `Power BI` `DAX`
+**Tech Stack:** Python, MySQL, Pandas, Power BI, DAX
 
-### Marketplace Data Automation
-Automated multi-channel marketplace data processing and ERP reconciliation.
+### 2. Marketplace Data Automation
 
-- Integrated Amazon, Walmart, Shopee, and Target Plus data
-- Built PHP and Python automation workflows for processing and reporting
-- Supported NetSuite transaction imports and reconciliation
+- Automated marketplace data processing and reporting.
+- Integrated Amazon, Walmart, Shopee, and Target Plus data.
+- Developed PHP and Python-based automation workflows.
+- Supported NetSuite ERP transaction imports and reconciliation.
 
-`PHP` `Python` `MySQL` `SQL` `NetSuite`
+**Tech Stack:** PHP, Python, MySQL, SQL, NetSuite
 
-### Target Plus Monitoring Dashboard
-Operational monitoring dashboard for marketplace order data quality.
+### 3. Target Plus Monitoring Dashboard
 
-- Tracked order acknowledgements and shipment tracking information
-- Identified missing, invalid, and duplicate order details
-- Automated daily reports and validation workflows
+- Developed monitoring dashboards for marketplace operations.
+- Monitored order acknowledgements and tracking information.
+- Identified missing, invalid, and duplicate order details.
+- Automated daily reports and validation workflows.
 
-`PHP` `MySQL` `JavaScript` `SQL`
+**Tech Stack:** PHP, MySQL, JavaScript, SQL
 
----
-
-## Certifications & Education
-
-- **Salesforce Certified Administrator**
-- **Salesforce Certified Platform Developer**
-- **B.E. Computer Science and Engineering** (2021–2025), Theni Kammavar Sangam College of Technology
-
----
-
-## Currently Developing
-
-- Advanced Python for data analytics
-- SQL optimization and advanced querying
-- Power BI and DAX
-- End-to-end ETL pipelines
-- Full-stack development with the MERN stack
-
----
-
-## GitHub Activity
+## GitHub Statistics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jeeva902529&show_icons=true&theme=default&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeeva902529&layout=compact&theme=default&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jeeva902529&show_icons=true&theme=merko&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeeva902529&layout=compact&theme=merko&hide_border=true" />
 </div>
 
----
+<div align="center">
+  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jeeva902529&theme=merko&hide_border=true" />
+</div>
 
-## Contact
+## Currently Focusing On
+
+- Advanced Python for Data Analytics
+- SQL Optimization & Advanced Queries
+- Power BI & DAX
+- End-to-End ETL Pipelines
+- Business Intelligence Projects
+- Full-Stack Development with MERN
+
+## Connect With Me
 
 <div align="center">
+  <a href="https://github.com/Jeeva902529">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Jeeva902529-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Jeeva902529)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+<br/>
 
-*Turning data into insight. Building automation. Driving better decisions.*
-
+<div align="center">
+  <b>Turning Data into Insights. Building Automation. Driving Better Decisions.</b>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11110f,55:31572c,100:c6ff26&height=100&section=footer" width="100%"/>
 </div>
