@@ -133,7 +133,25 @@ flowchart LR
 
 ---
 
-### 2. [Online Restaurant Management System](https://github.com/Jeeva902529/Online-restaurant-management-system) *(MERN Stack)*
+### 2. [LIVE Target Plus Order Sync Reconciliation Monitor](https://github.com/Jeeva902529/target-order-sync-reconciliation)
+*Multi-tenant Python & MySQL real-time order status reconciliation monitor against the **Target Plus Seller Orders REST API**.*
+
+> **Explore Code:** [Repository](https://github.com/Jeeva902529/target-order-sync-reconciliation) · [Monitor Script (`target_sync_monitor.py`)](https://github.com/Jeeva902529/target-order-sync-reconciliation/blob/main/target_sync_monitor.py) · [Storefront Schema (`schema.sql`)](https://github.com/Jeeva902529/target-order-sync-reconciliation/blob/main/database/schema.sql)
+
+<details open>
+<summary><b>Interactive UI Preview: LIVE Target Order Sync Dashboard</b></summary>
+<br/>
+<p>Executes a single multi-tenant MySQL <code>UNION ALL</code> query across configured storefront databases and compares <code>Acked</code> vs. Target <code>UNSHIPPED</code> and <code>ReadyToShip</code> vs. Target <code>RELEASED_FOR_SHIPMENT</code> on an auto-refreshing dashboard. <i>(Store names anonymized for portfolio demo.)</i></p>
+<div align="center">
+  <a href="https://github.com/Jeeva902529/target-order-sync-reconciliation">
+    <img src="https://raw.githubusercontent.com/Jeeva902529/target-order-sync-reconciliation/main/docs/screenshots/target-sync-dashboard.png" width="90%" alt="LIVE Target Order Sync Reconciliation Dashboard"/>
+  </a>
+</div>
+</details>
+
+---
+
+### 3. [Online Restaurant Management System](https://github.com/Jeeva902529/Online-restaurant-management-system) *(MERN Stack)*
 *Full-stack restaurant ordering & operations platform with live customer and admin deployments on Vercel.*
 
 - **Live Demos:** [Open Customer App (`User-Host`)](https://user-host-pb74.vercel.app) · [Open Admin Dashboard (`Admin-Host`)](https://admin-host.vercel.app)
@@ -151,7 +169,7 @@ flowchart LR
 
 ---
 
-### 3. Marketplace Operations & BI Workflows *(Click Each Card to Explore)*
+### 4. Marketplace Operations & BI Workflows *(Click Each Card to Explore)*
 
 <details>
 <summary><b>Amazon E-commerce Data Analytics Pipeline (Python · MySQL · Power BI)</b></summary>
@@ -168,15 +186,6 @@ flowchart LR
 
 - Automated daily settlement processing and reconciliation across **Amazon, Walmart, Shopee, and Target Plus**.
 - Built **PHP** and **Python** scripts to prepare structured CSV import templates and verify financial consistency inside **NetSuite ERP**.
-
-</details>
-
-<details>
-<summary><b>Target Plus Order Monitoring Dashboard (PHP · MySQL · JavaScript)</b></summary>
-<br/>
-
-- Built operational monitoring dashboards tracking order acknowledgements and shipment tracking syncs.
-- Automated detection of missing, invalid, and duplicate order records before ERP posting.
 
 </details>
 
