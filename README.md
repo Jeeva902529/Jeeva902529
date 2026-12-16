@@ -151,7 +151,36 @@ flowchart LR
 
 ---
 
-### 3. [Online Restaurant Management System](https://github.com/Jeeva902529/Online-restaurant-management-system) *(MERN Stack)*
+### 3. [Amazon E-Commerce Data Analytics & BI Pipeline](https://github.com/Jeeva902529/amazon-data-analytics)
+*End-to-end **Python, MariaDB/MySQL Stored Procedures, and Power BI** analytics pipeline on synthetic Amazon UK settlement data (`~6,118` rows).*
+
+> **Explore Code:** [Repository](https://github.com/Jeeva902529/amazon-data-analytics) · [Python Loader (`Data_Staging.py`)](https://github.com/Jeeva902529/amazon-data-analytics/blob/main/python/Data_Staging.py) · [SQL ETL (`schema_and_etl.sql`)](https://github.com/Jeeva902529/amazon-data-analytics/blob/main/sql/schema_and_etl.sql) · [4-Page PDF Report](https://github.com/Jeeva902529/amazon-data-analytics/blob/main/reports/data_quality_report.pdf)
+
+<details open>
+<summary><b>Interactive BI Preview 1: Executive Overview (`48K` Net Total · `4,280` Orders)</b></summary>
+<br/>
+<p>5 KPI cards, a Date-Wise Products Sold Matrix (<code>Order</code> transactions), and a Transaction Overview bar chart comparing settled vs. deferred activity.</p>
+<div align="center">
+  <a href="https://github.com/Jeeva902529/amazon-data-analytics">
+    <img src="https://raw.githubusercontent.com/Jeeva902529/amazon-data-analytics/main/docs/screenshots/executive-overview.png" width="90%" alt="Amazon Analytics Executive Overview"/>
+  </a>
+</div>
+</details>
+
+<details>
+<summary><b>Interactive BI Preview 2: Product, Fulfilment &amp; Financial Analysis Pages</b></summary>
+<br/>
+<p>Includes Top 10 Products by Sales &amp; Quantity, FBA vs. FBM breakdown (<code>86.64%</code> FBA), Postal Code analysis, and full Financial Reconciliation (<code>127,198.76</code> Principal + <code>-79,253.59</code> Fees/Adjustments = <code>47,945.17</code> Net).</p>
+<div align="center">
+  <a href="https://github.com/Jeeva902529/amazon-data-analytics">
+    <img src="https://raw.githubusercontent.com/Jeeva902529/amazon-data-analytics/main/docs/screenshots/financial-analysis.png" width="90%" alt="Amazon Analytics Financial Analysis"/>
+  </a>
+</div>
+</details>
+
+---
+
+### 4. [Online Restaurant Management System](https://github.com/Jeeva902529/Online-restaurant-management-system) *(MERN Stack)*
 *Full-stack restaurant ordering & operations platform with live customer and admin deployments on Vercel.*
 
 - **Live Demos:** [Open Customer App (`User-Host`)](https://user-host-pb74.vercel.app) · [Open Admin Dashboard (`Admin-Host`)](https://admin-host.vercel.app)
@@ -169,16 +198,7 @@ flowchart LR
 
 ---
 
-### 4. Marketplace Operations & BI Workflows *(Click Each Card to Explore)*
-
-<details>
-<summary><b>Amazon E-commerce Data Analytics Pipeline (Python · MySQL · Power BI)</b></summary>
-<br/>
-
-- Built automated data import pipelines in **Python (`Pandas`)** and **MySQL** to clean, normalize, and validate marketplace transaction data.
-- Modeled sales, revenue, marketplace fees, and product profitability metrics in **Power BI (DAX)** for executive reporting.
-
-</details>
+### 5. Marketplace Operations & BI Workflows *(Industry Experience)*
 
 <details>
 <summary><b>Multi-Channel Marketplace & NetSuite Automation (PHP · Python · SQL)</b></summary>
