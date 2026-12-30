@@ -64,6 +64,14 @@
 
 ## 📊 Selected Projects
 
+<div align="center">
+  <a href="https://portfolio-omega-lilac-49.vercel.app/#projects">
+    <img src="./assets/projects-showcase.svg" width="100%" alt="Animated Selected Projects Showcase"/>
+  </a>
+</div>
+
+<br/>
+
 ### 1. [Walmart vs. NetSuite Reconciliation Suite](https://github.com/Jeeva902529/walmart-netsuite-reconciliation) *(Flagship · PHP 8 & MySQL)*
 > `28 Tables · 9 Stored Procs` · `3-Way Variance (> $0.01)` · `WFS & Seller CSV Export`
 
