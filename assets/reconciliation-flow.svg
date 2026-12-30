@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="100%" height="260">
+  <defs>
+    <linearGradient id="flowBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#04070c"/>
+      <stop offset="50%" stop-color="#060d18"/>
+      <stop offset="100%" stop-color="#04070c"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#e8c97a"/>
+      <stop offset="100%" stop-color="#6ee7b7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="12" fill="url(#flowBg)" stroke="#f3efe6" stroke-opacity="0.12"/>
+
+  <!-- Connecting Pipeline Track -->
+  <line x1="160" y1="125" x2="1040" y2="125" stroke="#f3efe6" stroke-opacity="0.15" stroke-width="2"/>
+  <line x1="160" y1="125" x2="1040" y2="125" stroke="url(#beam)" stroke-width="2.5" stroke-dasharray="12 10">
+    <animate attributeName="stroke-dashoffset" values="44;0" dur="1.6s" repeatCount="indefinite"/>
+  </line>
+
+  <!-- Moving Data Packets -->
+  <circle cy="125" r="5" fill="#d4af37">
+    <animate attributeName="cx" values="160;1040" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="125" r="4" fill="#6ee7b7">
+    <animate attributeName="cx" values="160;1040" dur="4s" begin="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0" dur="4s" begin="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stage 01 -->
+  <g transform="translate(50,55)">
+    <rect width="230" height="140" rx="8" fill="#060d18" stroke="#d4af37" stroke-opacity="0.5"/>
+    <text x="20" y="34" fill="#d4af37" font-family="Consolas, monospace" font-size="11" font-weight="700">01 · INGEST</text>
+    <text x="20" y="66" fill="#f3efe6" font-family="Georgia, serif" font-size="22">Marketplace Feeds</text>
+    <text x="20" y="94" fill="#f3efe6" fill-opacity="0.7" font-family="Segoe UI, sans-serif" font-size="12">Amazon · Walmart · Target+</text>
+    <text x="20" y="114" fill="#6ee7b7" font-family="Consolas, monospace" font-size="11">CSV · XLSX · REST API</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(335,55)">
+    <rect width="230" height="140" rx="8" fill="#060d18" stroke="#d4af37" stroke-opacity="0.5"/>
+    <text x="20" y="34" fill="#d4af37" font-family="Consolas, monospace" font-size="11" font-weight="700">02 · TRANSFORM</text>
+    <text x="20" y="66" fill="#f3efe6" font-family="Georgia, serif" font-size="22">ETL &amp; Staging</text>
+    <text x="20" y="94" fill="#f3efe6" fill-opacity="0.7" font-family="Segoe UI, sans-serif" font-size="12">Python · Pandas · PHP 8</text>
+    <text x="20" y="114" fill="#6ee7b7" font-family="Consolas, monospace" font-size="11">4 Shopee Markets · Selenium</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(620,55)">
+    <rect width="230" height="140" rx="8" fill="#060d18" stroke="#d4af37" stroke-opacity="0.7"/>
+    <text x="20" y="34" fill="#d4af37" font-family="Consolas, monospace" font-size="11" font-weight="700">03 · RECONCILE</text>
+    <text x="20" y="66" fill="#f3efe6" font-family="Georgia, serif" font-size="22">SQL Audit Checks</text>
+    <text x="20" y="94" fill="#f3efe6" fill-opacity="0.7" font-family="Segoe UI, sans-serif" font-size="12">MySQL · Stored Procedures</text>
+    <text x="20" y="114" fill="#e8c97a" font-family="Consolas, monospace" font-size="11">Flags Variance &gt; $0.01</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(905,55)">
+    <rect width="245" height="140" rx="8" fill="#060d18" stroke="#6ee7b7" stroke-opacity="0.65"/>
+    <text x="20" y="34" fill="#6ee7b7" font-family="Consolas, monospace" font-size="11" font-weight="700">04 · PUBLISH</text>
+    <text x="20" y="66" fill="#f3efe6" font-family="Georgia, serif" font-size="22">NetSuite &amp; Power BI</text>
+    <text x="20" y="94" fill="#f3efe6" fill-opacity="0.7" font-family="Segoe UI, sans-serif" font-size="12">Invoices · Credit Memos · DAX</text>
+    <text x="20" y="114" fill="#6ee7b7" font-family="Consolas, monospace" font-size="11">50,000+ Daily Txns Verified</text>
+  </g>
+</svg>
